@@ -1,5 +1,5 @@
 A. Project Overview
-What does your script do?
+What does this script do?
 
 This Bash script automatically manages file backups.
 It keeps only a fixed number of old backups and deletes the rest.
@@ -134,4 +134,5 @@ Add configuration file (.conf) for easier setup.
 Add email or log notifications after rotation.
 
 Add parallel checksum creation for faster performance.
+
 
