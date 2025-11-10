@@ -68,21 +68,7 @@ When verifying, it runs:
 
 sha256sum -c backup.sha256
 
-Folder Structure Example
-/backups/
-│
-├── daily/
-│   ├── 2025-11-01/
-│   ├── 2025-11-02/
-│   └── ...
-│
-├── weekly/
-│   ├── 2025-W44/
-│   └── 2025-W45/
-│
-└── monthly/
-    ├── 2025-09/
-    └── 2025-10/
+
 
 D. Design Decisions
 Why this approach?
@@ -148,3 +134,4 @@ Add configuration file (.conf) for easier setup.
 Add email or log notifications after rotation.
 
 Add parallel checksum creation for faster performance.
+
